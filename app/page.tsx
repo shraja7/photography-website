@@ -1,10 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
+import { placeholderImage } from "@/app/_lib/placeholder-image";
 
 const featuredWork = [
-  { label: "Football", gradient: "from-orange-600/40 via-zinc-900 to-black" },
-  { label: "Basketball", gradient: "from-red-600/40 via-zinc-900 to-black" },
-  { label: "Track & Field", gradient: "from-amber-600/40 via-zinc-900 to-black" },
-  { label: "Soccer", gradient: "from-orange-500/40 via-zinc-900 to-black" },
+  { label: "Football", seed: "gridiron-1" },
+  { label: "Basketball", seed: "hardwood-1" },
+  { label: "Track & Field", seed: "track-1" },
+  { label: "Soccer", seed: "pitch-1" },
 ];
 
 const packages = [
@@ -28,7 +30,16 @@ const packages = [
 export default function Home() {
   return (
     <div>
-      <section className="relative flex min-h-[85vh] flex-col justify-end overflow-hidden border-b border-border bg-gradient-to-br from-zinc-900 via-black to-black px-6 pb-16 pt-32 sm:px-10">
+      <section className="relative flex min-h-[85vh] flex-col justify-end overflow-hidden border-b border-border px-6 pb-16 pt-32 sm:px-10">
+        <Image
+          src={placeholderImage("hero-action", 1920, 1080)}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/70 to-black/30" />
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--accent)_0%,_transparent_45%)] opacity-20" />
         <div className="relative mx-auto w-full max-w-6xl">
           <p className="text-sm font-semibold tracking-[0.3em] text-accent uppercase">
@@ -75,9 +86,17 @@ export default function Home() {
             <Link
               key={item.label}
               href="/work"
-              className={`group relative flex aspect-square items-end overflow-hidden rounded-lg bg-gradient-to-br ${item.gradient} p-4 transition-transform hover:-translate-y-1`}
+              className="group relative flex aspect-square items-end overflow-hidden rounded-lg bg-surface p-4 transition-transform hover:-translate-y-1"
             >
-              <span className="text-sm font-semibold tracking-wide uppercase text-foreground/90">
+              <Image
+                src={placeholderImage(item.seed, 500, 500)}
+                alt=""
+                fill
+                sizes="(min-width: 640px) 25vw, 50vw"
+                className="object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+              <span className="relative text-sm font-semibold tracking-wide uppercase text-foreground/90">
                 {item.label}
               </span>
             </Link>

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import { placeholderImage } from "@/app/_lib/placeholder-image";
 
 export const metadata: Metadata = {
   title: "Work | CreatedByRaja",
@@ -14,15 +16,15 @@ const categories = [
   "Baseball",
 ];
 
-const gradients = [
-  "from-orange-600/40 via-zinc-900 to-black",
-  "from-red-600/40 via-zinc-900 to-black",
-  "from-amber-600/40 via-zinc-900 to-black",
-  "from-orange-500/40 via-zinc-900 to-black",
-  "from-red-500/40 via-zinc-900 to-black",
-  "from-amber-500/40 via-zinc-900 to-black",
-  "from-orange-700/40 via-zinc-900 to-black",
-  "from-red-700/40 via-zinc-900 to-black",
+const photos = [
+  "gridiron-2",
+  "hardwood-2",
+  "track-2",
+  "pitch-2",
+  "gridiron-3",
+  "hardwood-3",
+  "track-3",
+  "pitch-3",
 ];
 
 export default function WorkPage() {
@@ -55,11 +57,19 @@ export default function WorkPage() {
       </div>
 
       <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-        {gradients.map((gradient, i) => (
+        {photos.map((seed) => (
           <div
-            key={i}
-            className={`aspect-[4/5] rounded-lg bg-gradient-to-br ${gradient}`}
-          />
+            key={seed}
+            className="relative aspect-[4/5] overflow-hidden rounded-lg bg-surface"
+          >
+            <Image
+              src={placeholderImage(seed, 480, 600)}
+              alt=""
+              fill
+              sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+              className="object-cover"
+            />
+          </div>
         ))}
       </div>
     </div>

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import { placeholderImage } from "@/app/_lib/placeholder-image";
 
 export const metadata: Metadata = {
   title: "About | CreatedByRaja",
@@ -16,7 +18,15 @@ export default function AboutPage() {
       </h1>
 
       <div className="mt-10 grid gap-10 sm:grid-cols-[300px_1fr]">
-        <div className="aspect-square rounded-lg bg-gradient-to-br from-orange-600/40 via-zinc-900 to-black" />
+        <div className="relative aspect-square overflow-hidden rounded-lg bg-surface">
+          <Image
+            src={placeholderImage("portrait-1", 600, 600)}
+            alt=""
+            fill
+            sizes="300px"
+            className="object-cover"
+          />
+        </div>
 
         <div className="space-y-4 text-muted">
           <p>
