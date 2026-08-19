@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "[Photographer] | Sports Photography",
+  title: "CreatedByRaja | Sports Photography",
   description:
     "Sports photography portfolio, prints, digital packages, and booking.",
 };

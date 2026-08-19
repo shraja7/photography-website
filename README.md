@@ -1,4 +1,4 @@
-# [Photographer Name] — Sports Photography
+# CreatedByRaja — Sports Photography
 
 A modern, image-first website for a sports photographer to showcase his portfolio, connect with customers, and sell his work — prints, digital packages, and video — directly online.
 

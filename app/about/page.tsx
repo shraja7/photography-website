@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About | [Photographer]",
+  title: "About | CreatedByRaja",
   description: "About the photographer.",
 };
 
@@ -12,7 +12,7 @@ export default function AboutPage() {
         About
       </p>
       <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
-        [Photographer]
+        CreatedByRaja
       </h1>
 
       <div className="mt-10 grid gap-10 sm:grid-cols-[300px_1fr]">

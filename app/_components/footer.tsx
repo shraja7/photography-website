@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-10 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-lg font-bold tracking-widest uppercase">
-            [Photographer]
+            CreatedByRaja
           </p>
           <p className="mt-1 text-sm text-muted">
             Sports photography &amp; video.
@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-border px-6 py-4 text-center text-xs text-muted">
-        © {new Date().getFullYear()} [Photographer]. All rights reserved.
+        © {new Date().getFullYear()} CreatedByRaja. All rights reserved.
       </div>
     </footer>
   );

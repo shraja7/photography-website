@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import BookForm from "./book-form";
 
 export const metadata: Metadata = {
-  title: "Book | [Photographer]",
+  title: "Book | CreatedByRaja",
   description: "Book a session, team shoot, or event coverage.",
 };
 

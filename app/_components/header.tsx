@@ -22,7 +22,7 @@ export default function Header() {
           className="text-lg font-bold tracking-widest uppercase"
           onClick={() => setOpen(false)}
         >
-          [Photographer]
+          CreatedByRaja
         </Link>
 
         <nav className="hidden gap-8 text-sm font-medium tracking-wide uppercase sm:flex">
